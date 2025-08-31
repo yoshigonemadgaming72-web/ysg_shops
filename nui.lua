@@ -1,0 +1,5 @@
+RegisterNUICallback("createCharacter", function(data, cb)
+    SetNuiFocus(false, false)
+    TriggerServerEvent("ysg:character:create", data)
+    cb({})
+end)
